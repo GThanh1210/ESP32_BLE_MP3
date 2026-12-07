@@ -1,0 +1,10 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.6\tools/idf_monitor.py -p COM18 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\84899\Desktop\ESP32\Project_ESP32\GATT_MP3\build\GATT_MP3.elf C:\Users\84899\Desktop\ESP32\Project_ESP32\GATT_MP3\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.6\tools\idf.py' '-p' 'COM18'
+--- WARNING: GDB cannot open serial ports accessed as COMx
+--- NOTE: Using \\.\COM18 instead...
+--- esp-idf-monitor 1.10.0 on \\.\COM18 115200
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+--- 0x40080400: _invalid_pc_placeholder at C:/Espressif/frameworks/esp-idf-v5.5.6/components/xtensa/xtensa_vectors.S:2259
+--- 0x4008063c: call_start_cpu0 at C:/Espressif/frameworks/esp-idf-v5.5.6/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x40080400: _invalid_pc_placeholder at C:/Espressif/frameworks/esp-idf-v5.5.6/components/xtensa/xtensa_vectors.S:2259
+--- 0x4008063c: call_start_cpu0 at C:/Espressif/frameworks/esp-idf-v5.5.6/components/bootloader/subproject/main/bootloader_start.c:27
+

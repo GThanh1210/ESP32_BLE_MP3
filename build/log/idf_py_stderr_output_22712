@@ -1,0 +1,21 @@
+Command: ninja all
+CMake Error at C:/Espressif/frameworks/esp-idf-v5.5.6/tools/cmake/component.cmake:494 (add_library):
+  Cannot find source file:
+
+    C:/Users/84899/Desktop/ESP32/Project_ESP32/GATT_MP3/components/Gatt_Gap/SD_Card.c
+
+  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm
+  .ccm .cxxm .c++m .h .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90
+  .f95 .f03 .hip .ispc
+Call Stack (most recent call first):
+  components/Gatt_Gap/CMakeLists.txt:1 (idf_component_register)
+
+
+CMake Error at C:/Espressif/frameworks/esp-idf-v5.5.6/tools/cmake/component.cmake:494 (add_library):
+  No SOURCES given to target: __idf_Gatt_Gap
+Call Stack (most recent call first):
+  components/Gatt_Gap/CMakeLists.txt:1 (idf_component_register)
+
+
+CMake Generate step failed.  Build files cannot be regenerated correctly.
+ninja: error: rebuilding 'build.ninja': subcommand failed

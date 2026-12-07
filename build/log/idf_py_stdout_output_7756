@@ -1,0 +1,25 @@
+Command: ninja all
+[1/10] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\84899\Desktop\ESP32\Project_ESP32\GATT_MP3\build\bootloader\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.5.6/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 C:/Users/84899/Desktop/ESP32/Project_ESP32/GATT_MP3/build/bootloader/bootloader.bin"
+Bootloader binary size 0x6590 bytes. 0xa70 bytes (9%) free.
+[2/10] No install step for 'bootloader'
+[3/10] Completed 'bootloader'
+[4/10] Building C object esp-idf/Gatt_Gap/CMakeFiles/__idf_Gatt_Gap.dir/Gatt_Gap.c.obj
+C:/Users/84899/Desktop/ESP32/Project_ESP32/GATT_MP3/components/Gatt_Gap/Gatt_Gap.c:21:13: warning: 'start_adv' declared 'static' but never defined [-Wunused-function]
+   21 | static void start_adv();
+      |             ^~~~~~~~~
+C:/Users/84899/Desktop/ESP32/Project_ESP32/GATT_MP3/components/Gatt_Gap/Gatt_Gap.c:23:12: warning: 'heart_rate_chr_access' defined but not used [-Wunused-function]
+   23 | static int heart_rate_chr_access(uint16_t conn_handle, uint16_t attr_handle, struct ble_gatt_access_ctxt *ctxt, void *arg)
+      |            ^~~~~~~~~~~~~~~~~~~~~
+[5/10] Linking C static library esp-idf\Gatt_Gap\libGatt_Gap.a
+[6/10] Linking C static library esp-idf\main\libmain.a
+[7/10] Generating esp-idf/esp_system/ld/sections.ld
+[8/10] Linking CXX executable GATT_MP3.elf
+[9/10] Generating binary image from built executable
+esptool.py v4.12.0
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated C:/Users/84899/Desktop/ESP32/Project_ESP32/GATT_MP3/build/GATT_MP3.bin
+[10/10] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\84899\Desktop\ESP32\Project_ESP32\GATT_MP3\build\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.5.6/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/Users/84899/Desktop/ESP32/Project_ESP32/GATT_MP3/build/partition_table/partition-table.bin C:/Users/84899/Desktop/ESP32/Project_ESP32/GATT_MP3/build/GATT_MP3.bin"
+GATT_MP3.bin binary size 0x2d920 bytes. Smallest app partition is 0x100000 bytes. 0xd26e0 bytes (82%) free.
