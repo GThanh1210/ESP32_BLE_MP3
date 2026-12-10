@@ -1,19 +1,4 @@
 #include "Gatt_Gap.h"
-#include <assert.h>
-#include <stdio.h>
-#include <stdint.h>
-#include "freertos/FreeRTOS.h"
-#include "freertos/task.h"
-#include "driver/gpio.h"
-
-#include "esp_log.h"
-#include "nvs_flash.h"
-#include "nimble/nimble_port.h"
-#include "nimble/nimble_port_freertos.h"
-#include "host/ble_hs.h"
-#include "host/util/util.h"
-#include "services/gap/ble_svc_gap.h"
-#include "services/gatt/ble_svc_gatt.h"
 
 #define TAG "GATT_GAP"
 #define SVC_UUID16 0x2026 // ma nhan dien dich vu GATT tu tao
@@ -25,7 +10,22 @@ static uint16_t conn_handle = BLE_HS_CONN_HANDLE_NONE; // handle cua ket noi hie
 static bool notify_enable = false;                     // cho biet client da dang ky nhan notification chua
 static uint16_t chr_val_handle;                        // handle do NimBLE gan cho gia tri characteristic. Handle la so noi dung de tham chieu thuoc tinh GATT
 
+static gatt_write_callback_t on_write_cb = NULL;
+
+// dang ky nhan du lieu
+void GATT_RegisterWriteCallBack(gatt_write_callback_t cb)
+{
+    on_write_cb = cb;
+}
+
+//cho ham main doc duoc gia cua chr_value neu can
+uint8_t GATT_GetChrValue(void)
+{
+    return chr_value;
+}
+
 static void start_adv();
+
 // ham handle khi client ghi hoac doc
 static int heart_rate_chr_access(uint16_t conn_handle, uint16_t attr_handle, struct ble_gatt_access_ctxt *ctxt, void *arg)
 {
@@ -34,26 +34,29 @@ static int heart_rate_chr_access(uint16_t conn_handle, uint16_t attr_handle, str
 
     switch (ctxt->op)
     {
-    // khi Client doc
-    case BLE_GATT_ACCESS_OP_READ_CHR:
+        // khi Client doc
+        case BLE_GATT_ACCESS_OP_READ_CHR:
+            return os_mbuf_append(ctxt->om, &chr_value, sizeof(chr_value)) == 0 ? 0 : BLE_ATT_ERR_INSUFFICIENT_RES;
+            // them du lieu cua chr_value vao cuoi vung dem ctxt->om
 
-        return os_mbuf_append(ctxt->om, &chr_value, sizeof(chr_value)) == 0 ? 0 : BLE_ATT_ERR_INSUFFICIENT_RES;
-        // them du lieu cua chr_value vao cuoi vung dem ctxt->om
+        // khi Client ghi
+        case BLE_GATT_ACCESS_OP_WRITE_CHR:
+            if (OS_MBUF_PKTLEN(ctxt->om) != sizeof(chr_value)) // lay do dai data client gui
+                return BLE_ATT_ERR_INVALID_ATTR_VALUE_LEN;
+            // neu khong loi thi chep data vao om va do lon data
+            ble_hs_mbuf_to_flat(ctxt->om, &chr_value, sizeof(chr_value), &len);
 
-    // khi Client ghi
-    case BLE_GATT_ACCESS_OP_WRITE_CHR:
-        if (OS_MBUF_PKTLEN(ctxt->om) != sizeof(chr_value)) // lay do dai data client gui
-            return BLE_ATT_ERR_INVALID_ATTR_VALUE_LEN;
-        // neu khong loi thi chep data vao om va do lon data
-        ble_hs_mbuf_to_flat(ctxt->om, &chr_value, sizeof(chr_value), &len);
+            // do something
+            if (on_write_cb != NULL)
+            {
+                on_write_cb(chr_value);
+            }
+            ESP_LOGI(TAG, "client wrote: %u", chr_value);
+            return 0;
 
-        // do something
-        ESP_LOGI(TAG, "client wrote: %u", chr_value);
-        return 0;
-
-    default:
-        // neu thao tac khac doc va ghi tra loi
-        return BLE_ATT_ERR_UNLIKELY;
+        default:
+            // neu thao tac khac doc va ghi tra loi
+            return BLE_ATT_ERR_UNLIKELY;
     }
 }
 
@@ -131,7 +134,7 @@ static void start_adv()
     ESP_LOGI(TAG, "advertising as %s", name);
 }
 
-// GATT: service table (kahi bao cac GATT service va characteristic ma ESP32 cung cap cho cac thiet bi BLE khac)
+// GATT: service table (khai bao cac GATT service va characteristic ma ESP32 cung cap cho cac thiet bi BLE khac)
 static const struct ble_gatt_svc_def gatt_svcs[] =
 {
         {
@@ -151,7 +154,8 @@ static const struct ble_gatt_svc_def gatt_svcs[] =
         {0},
 
 };
-
+// duoc goi khi NimBLE host da dong bo voi BlueTooth controler
+// chuan bi dia chi BLE roi bat dau quang ba de client co the tim thay GATT ESP32
 static void on_sync()
 {
     // dam bao thiet bi co dia chi BLE phu hop
@@ -169,7 +173,8 @@ static void host_task(void *param)
     //don dep NimBLE khi chuong trinh khong can su dung nua
     nimble_port_freertos_deinit();
 }
-    
+  
+
 void GATT_Init(void)
 {
     ESP_ERROR_CHECK(nimble_port_init());
@@ -187,4 +192,6 @@ void GATT_Init(void)
     assert(rc == 0);
 
     nimble_port_freertos_init(host_task);
+    // xTaskCreate(notify_task, "notify", 2048, NULL, 5, NULL);
+
 }

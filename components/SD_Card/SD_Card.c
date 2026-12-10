@@ -17,7 +17,7 @@
 
 
 
-static const char *TAG = "\nSPI ";
+static const char *TAG = "SPI";
 
 void SPI_Init()
 {
@@ -63,8 +63,8 @@ void SPI_Init()
 
     //Cau hinh cac tham so cho he thong FATFS khi mount (FATFS)
     esp_vfs_fat_mount_config_t mount_config = {
-        .format_if_mount_failed = false, // khong format the nho neu mount that bai
-        .max_files = 5, // So luong file mo cung luc 
+        .format_if_mount_failed = false,   // khong format the nho neu mount that bai
+        .max_files = 5,                    // So luong file mo cung luc 
         .allocation_unit_size = 16 * 1024, // chia cac vung nho ra 16KB de de quan ly
     };
     

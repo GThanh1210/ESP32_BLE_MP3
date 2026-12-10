@@ -1,3 +1,4 @@
 {
-    "idf.currentSetup": "C:/Espressif/frameworks/esp-idf-v5.5.6/"
+    "idf.currentSetup": "C:/Espressif/frameworks/esp-idf-v5.5.6/",
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/build/compile_commands.json"
 }

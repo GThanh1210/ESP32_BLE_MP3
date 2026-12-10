@@ -1,0 +1,69 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.6\tools/idf_monitor.py -p COM18 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\84899\Desktop\ESP32\Project_ESP32\GATT_MP3\build\GATT_MP3.elf C:\Users\84899\Desktop\ESP32\Project_ESP32\GATT_MP3\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.6\tools\idf.py' '-p' 'COM18'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6180
+load:0x40078000,len:15852
+load:0x40080400,len:3876
+entry 0x4008063c
+[0;32mI (27) boot: ESP-IDF v5.5.6-dirty 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Dec  8 2026 15:08:42[0m
+[0;32mI (28) boot: chip revision: v3.1[0m
+[0;32mI (29) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (33) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (40) boot: Partition Table:[0m
+[0;32mI (43) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (49) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (55) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (62) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (69) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0e8c4h ( 59588) map[0m
+[0;32mI (96) esp_image: segment 1: paddr=0001e8ec vaddr=3ffbdb60 size=0172ch (  5932) load[0m
+[0;32mI (99) esp_image: segment 2: paddr=00020020 vaddr=400d0020 size=25568h (152936) map[0m
+[0;32mI (152) esp_image: segment 3: paddr=00045590 vaddr=3ffbf28c size=0292ch ( 10540) load[0m
+[0;32mI (157) esp_image: segment 4: paddr=00047ec4 vaddr=40080000 size=108b4h ( 67764) load[0m
+[0;32mI (183) esp_image: segment 5: paddr=00058780 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (192) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (199) cpu_start: Multicore app[0m
+[0;32mI (208) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (208) cpu_start: Pro cpu start user code[0m
+[0;32mI (208) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (210) app_init: Application information:[0m
+[0;32mI (214) app_init: Project name:     GATT_MP3[0m
+[0;32mI (218) app_init: App version:      6bf92bc-dirty[0m
+[0;32mI (222) app_init: Compile time:     Dec  8 2026 14:43:41[0m
+[0;32mI (227) app_init: ELF file SHA256:  3bd634ff0...[0m
+[0;32mI (231) app_init: ESP-IDF:          v5.5.6-dirty[0m
+[0;32mI (236) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (240) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (244) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (248) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (254) heap_init: At 3FFAE6E0 len 0000F480 (61 KiB): DRAM[0m
+[0;32mI (259) heap_init: At 3FFC2568 len 0001DA98 (118 KiB): DRAM[0m
+[0;32mI (264) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (270) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (275) heap_init: At 400908B4 len 0000F74C (61 KiB): IRAM[0m
+[0;32mI (282) spi_flash: detected chip: generic[0m
+[0;32mI (284) spi_flash: flash io: dio[0m
+[0;33mW (287) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (300) coexist: coex firmware version: 99f7a27[0m
+[0;32mI (304) main_task: Started on CPU0[0m
+[0;32mI (304) main_task: Calling app_main()[0m
+[0;32mI (324) [0m
+SPI : Initinalizing SD Card
+[0;32mI (334) [0m
+SPI : Mounting file system
+[0;32mI (334) sdspi_transaction: cmd=52, R1 response: command not supported[0m
+[0;32mI (374) sdspi_transaction: cmd=5, R1 response: command not supported[0m
+Name: 
+Type: SDHC
+Speed: 8.00 MHz (limit: 8.00 MHz)
+Size: 7680MB
+CSD: ver=2, sector_size=512, capacity=15728640 read_bl_len=9
+SSR: bus_width=1
+[0;32mI (404) [0m
+SPI : Mounting file system
+[0;32mI (404) main_task: Returned from app_main()[0m

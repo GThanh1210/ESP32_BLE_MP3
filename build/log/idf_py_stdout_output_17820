@@ -1,0 +1,378 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.6\tools/idf_monitor.py -p COM19 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\84899\Desktop\ESP32\Project_ESP32\GATT_MP3\build\GATT_MP3.elf C:\Users\84899\Desktop\ESP32\Project_ESP32\GATT_MP3\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.6\tools\idf.py' '-p' 'COM19'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6180
+load:0x40078000,len:15852
+load:0x40080400,len:3876
+entry 0x4008063c
+[0;32mI (27) boot: ESP-IDF v5.5.6-dirty 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Dec  8 2026 15:08:42[0m
+[0;32mI (28) boot: chip revision: v3.1[0m
+[0;32mI (29) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (33) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (40) boot: Partition Table:[0m
+[0;32mI (43) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (49) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (55) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (62) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (69) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=18274h ( 98932) map[0m
+[0;32mI (110) esp_image: segment 1: paddr=0002829c vaddr=3ffbdb60 size=05268h ( 21096) load[0m
+[0;32mI (118) esp_image: segment 2: paddr=0002d50c vaddr=40080000 size=02b0ch ( 11020) load[0m
+[0;32mI (123) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=5c8c4h (379076) map[0m
+[0;32mI (253) esp_image: segment 4: paddr=0008c8ec vaddr=40082b0c size=18ab8h (101048) load[0m
+[0;32mI (293) esp_image: segment 5: paddr=000a53ac vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (307) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (313) cpu_start: Multicore app[0m
+[0;32mI (321) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (321) cpu_start: Pro cpu start user code[0m
+[0;32mI (321) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (323) app_init: Application information:[0m
+[0;32mI (327) app_init: Project name:     GATT_MP3[0m
+[0;32mI (331) app_init: App version:      6bf92bc-dirty[0m
+[0;32mI (335) app_init: Compile time:     Dec  8 2026 14:43:41[0m
+[0;32mI (341) app_init: ELF file SHA256:  6f9f577e5...[0m
+[0;32mI (345) app_init: ESP-IDF:          v5.5.6-dirty[0m
+[0;32mI (349) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (353) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (357) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (361) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (367) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (372) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (377) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (383) heap_init: At 3FFC45D8 len 0001BA28 (110 KiB): DRAM[0m
+[0;32mI (388) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (393) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (399) heap_init: At 4009B5C4 len 00004A3C (18 KiB): IRAM[0m
+[0;32mI (406) spi_flash: detected chip: generic[0m
+[0;32mI (408) spi_flash: flash io: dio[0m
+[0;33mW (411) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (424) coexist: coex firmware version: 99f7a27[0m
+[0;32mI (428) main_task: Started on CPU0[0m
+[0;32mI (428) main_task: Calling app_main()[0m
+[0;32mI (438) SPI: Initinalizing SD Card[0m
+[0;32mI (438) SPI: Mounting file system[0m
+[0;32mI (438) sdspi_transaction: cmd=52, R1 response: command not supported[0m
+[0;32mI (478) sdspi_transaction: cmd=5, R1 response: command not supported[0m
+Name: 
+Type: SDHC
+Speed: 8.00 MHz (limit: 8.00 MHz)
+Size: 7680MB
+CSD: ver=2, sector_size=512, capacity=15728640 read_bl_len=9
+SSR: bus_width=1
+[0;32mI (508) SPI: Mounting file system[0m
+[0;32mI (508) I2S: I2S Init DONE[0m
+[0;32mI (518) BTDM_INIT: BT controller compile version [919c7f4][0m
+[0;32mI (518) BTDM_INIT: Using main XTAL as clock source[0m
+[0;32mI (518) BTDM_INIT: Bluetooth MAC: 08:a6:f7:ba:6c:92[0m
+[0;32mI (528) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (868) main_task: Returned from app_main()[0m
+[0;32mI (908) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (908) NimBLE: disc_mode=2[0m
+[0;32mI (908) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (908) NimBLE: [0m
+
+[0;32mI (918) GATT_GAP: advertising as NThanh[0m
+[0;32mI (3948) GATT_GAP: connected[0m
+[0;32mI (11748) GATT_GAP: client wrote: 1[0m
+Guru Meditation Error: Core  1 panic'ed (LoadProhibited). Exception was unhandled.
+
+Core  1 register dump:
+PC      : 0x400014dc  PS      : 0x00060430  A0      : 0x80124385  A1      : 0x3ffdf100  
+A2      : 0x00000001  A3      : 0xfffffffd  A4      : 0x000000ff  A5      : 0x0000ff00  
+A6      : 0x00ff0000  A7      : 0xff000000  A8      : 0x00000000  A9      : 0x3ffdf0c0  
+A10     : 0x00000000  A11     : 0x00000001  A12     : 0x3ffdf344  A13     : 0x00000000  
+A14     : 0x3f403664  A15     : 0x3ffdf314  SAR     : 0x00000004  EXCCAUSE: 0x0000001c  
+EXCVADDR: 0x00000001  LBEG    : 0x400014fd  LEND    : 0x4000150d  LCOUNT  : 0xfffffffd  
+
+
+Backtrace: 0x400014d9:0x3ffdf100 0x40124382:0x3ffdf110 0x4011c1c5:0x3ffdf430 0x40098647:0x3ffdf460 0x400d9163:0x3ffdf4c0 0x4009219d:0x3ffdf500
+
+
+
+
+ELF file SHA256: 6f9f577e5
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6180
+load:0x40078000,len:15852
+load:0x40080400,len:3876
+entry 0x4008063c
+[0;32mI (27) boot: ESP-IDF v5.5.6-dirty 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Dec  8 2026 15:08:42[0m
+[0;32mI (27) boot: chip revision: v3.1[0m
+[0;32mI (29) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (33) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (40) boot: Partition Table:[0m
+[0;32mI (42) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (49) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (55) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (62) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (69) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=18274h ( 98932) map[0m
+[0;32mI (110) esp_image: segment 1: paddr=0002829c vaddr=3ffbdb60 size=05268h ( 21096) load[0m
+[0;32mI (118) esp_image: segment 2: paddr=0002d50c vaddr=40080000 size=02b0ch ( 11020) load[0m
+[0;32mI (122) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=5c8c4h (379076) map[0m
+[0;32mI (253) esp_image: segment 4: paddr=0008c8ec vaddr=40082b0c size=18ab8h (101048) load[0m
+[0;32mI (293) esp_image: segment 5: paddr=000a53ac vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (307) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (312) cpu_start: Multicore app[0m
+[0;32mI (321) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (321) cpu_start: Pro cpu start user code[0m
+[0;32mI (321) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (323) app_init: Application information:[0m
+[0;32mI (327) app_init: Project name:     GATT_MP3[0m
+[0;32mI (331) app_init: App version:      6bf92bc-dirty[0m
+[0;32mI (335) app_init: Compile time:     Dec  8 2026 14:43:41[0m
+[0;32mI (340) app_init: ELF file SHA256:  6f9f577e5...[0m
+[0;32mI (345) app_init: ESP-IDF:          v5.5.6-dirty[0m
+[0;32mI (349) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (353) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (357) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (361) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (367) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (372) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (377) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (382) heap_init: At 3FFC45D8 len 0001BA28 (110 KiB): DRAM[0m
+[0;32mI (388) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (393) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (399) heap_init: At 4009B5C4 len 00004A3C (18 KiB): IRAM[0m
+[0;32mI (405) spi_flash: detected chip: generic[0m
+[0;32mI (407) spi_flash: flash io: dio[0m
+[0;33mW (410) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (424) coexist: coex firmware version: 99f7a27[0m
+[0;32mI (428) main_task: Started on CPU0[0m
+[0;32mI (428) main_task: Calling app_main()[0m
+[0;32mI (438) SPI: Initinalizing SD Card[0m
+[0;32mI (438) SPI: Mounting file system[0m
+[0;32mI (438) sdspi_transaction: cmd=52, R1 response: command not supported[0m
+[0;32mI (478) sdspi_transaction: cmd=5, R1 response: command not supported[0m
+Name: 
+Type: SDHC
+Speed: 8.00 MHz (limit: 8.00 MHz)
+Size: 7680MB
+CSD: ver=2, sector_size=512, capacity=15728640 read_bl_len=9
+SSR: bus_width=1
+[0;32mI (508) SPI: Mounting file system[0m
+[0;32mI (508) I2S: I2S Init DONE[0m
+[0;32mI (518) BTDM_INIT: BT controller compile version [919c7f4][0m
+[0;32mI (518) BTDM_INIT: Using main XTAL as clock source[0m
+[0;32mI (518) BTDM_INIT: Bluetooth MAC: 08:a6:f7:ba:6c:92[0m
+[0;32mI (528) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (868) main_task: Returned from app_main()[0m
+[0;32mI (908) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (908) NimBLE: disc_mode=2[0m
+[0;32mI (908) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (908) NimBLE: [0m
+
+[0;32mI (918) GATT_GAP: advertising as NThanh[0m
+[0;32mI (9068) GATT_GAP: connected[0m
+[0;33mW (22958) MAIN_MP3: CMD not available[0m
+[0;32mI (22958) GATT_GAP: client wrote: 0[0m
+[0;32mI (32708) GATT_GAP: client wrote: 1[0m
+Guru Meditation Error: Core  1 panic'ed (LoadProhibited). Exception was unhandled.
+
+Core  1 register dump:
+PC      : 0x400014dc  PS      : 0x00060430  A0      : 0x80124385  A1      : 0x3ffdf100  
+A2      : 0x00000001  A3      : 0xfffffffd  A4      : 0x000000ff  A5      : 0x0000ff00  
+A6      : 0x00ff0000  A7      : 0xff000000  A8      : 0x00000000  A9      : 0x3ffdf0c0  
+A10     : 0x00000000  A11     : 0x00000001  A12     : 0x3ffdf344  A13     : 0x00000000  
+A14     : 0x3f403664  A15     : 0x3ffdf314  SAR     : 0x00000004  EXCCAUSE: 0x0000001c  
+EXCVADDR: 0x00000001  LBEG    : 0x400014fd  LEND    : 0x4000150d  LCOUNT  : 0xfffffffd  
+
+
+Backtrace: 0x400014d9:0x3ffdf100 0x40124382:0x3ffdf110 0x4011c1c5:0x3ffdf430 0x40098647:0x3ffdf460 0x400d9163:0x3ffdf4c0 0x4009219d:0x3ffdf500
+
+
+
+
+ELF file SHA256: 6f9f577e5
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6180
+load:0x40078000,len:15852
+load:0x40080400,len:3876
+entry 0x4008063c
+[0;32mI (27) boot: ESP-IDF v5.5.6-dirty 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Dec  8 2026 15:08:42[0m
+[0;32mI (27) boot: chip revision: v3.1[0m
+[0;32mI (29) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (33) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (40) boot: Partition Table:[0m
+[0;32mI (42) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (49) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (55) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (62) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (69) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=18274h ( 98932) map[0m
+[0;32mI (110) esp_image: segment 1: paddr=0002829c vaddr=3ffbdb60 size=05268h ( 21096) load[0m
+[0;32mI (118) esp_image: segment 2: paddr=0002d50c vaddr=40080000 size=02b0ch ( 11020) load[0m
+[0;32mI (122) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=5c8c4h (379076) map[0m
+[0;32mI (253) esp_image: segment 4: paddr=0008c8ec vaddr=40082b0c size=18ab8h (101048) load[0m
+[0;32mI (293) esp_image: segment 5: paddr=000a53ac vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (307) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (312) cpu_start: Multicore app[0m
+[0;32mI (321) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (321) cpu_start: Pro cpu start user code[0m
+[0;32mI (321) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (323) app_init: Application information:[0m
+[0;32mI (327) app_init: Project name:     GATT_MP3[0m
+[0;32mI (331) app_init: App version:      6bf92bc-dirty[0m
+[0;32mI (335) app_init: Compile time:     Dec  8 2026 14:43:41[0m
+[0;32mI (340) app_init: ELF file SHA256:  6f9f577e5...[0m
+[0;32mI (345) app_init: ESP-IDF:          v5.5.6-dirty[0m
+[0;32mI (349) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (353) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (357) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (361) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (367) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (372) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (377) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (382) heap_init: At 3FFC45D8 len 0001BA28 (110 KiB): DRAM[0m
+[0;32mI (388) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (393) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (399) heap_init: At 4009B5C4 len 00004A3C (18 KiB): IRAM[0m
+[0;32mI (405) spi_flash: detected chip: generic[0m
+[0;32mI (407) spi_flash: flash io: dio[0m
+[0;33mW (410) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (424) coexist: coex firmware version: 99f7a27[0m
+[0;32mI (428) main_task: Started on CPU0[0m
+[0;32mI (428) main_task: Calling app_main()[0m
+[0;32mI (438) SPI: Initinalizing SD Card[0m
+[0;32mI (438) SPI: Mounting file system[0m
+[0;32mI (438) sdspi_transaction: cmd=52, R1 response: command not supported[0m
+[0;32mI (478) sdspi_transaction: cmd=5, R1 response: command not supported[0m
+Name: 
+Type: SDHC
+Speed: 8.00 MHz (limit: 8.00 MHz)
+Size: 7680MB
+CSD: ver=2, sector_size=512, capacity=15728640 read_bl_len=9
+SSR: bus_width=1
+[0;32mI (508) SPI: Mounting file system[0m
+[0;32mI (508) I2S: I2S Init DONE[0m
+[0;32mI (518) BTDM_INIT: BT controller compile version [919c7f4][0m
+[0;32mI (518) BTDM_INIT: Using main XTAL as clock source[0m
+[0;32mI (518) BTDM_INIT: Bluetooth MAC: 08:a6:f7:ba:6c:92[0m
+[0;32mI (528) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (858) main_task: Returned from app_main()[0m
+[0;32mI (898) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (898) NimBLE: disc_mode=2[0m
+[0;32mI (898) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (908) NimBLE: [0m
+
+[0;32mI (908) GATT_GAP: advertising as NThanh[0m
+[0;32mI (16778) GATT_GAP: connected[0m
+[0;32mI (29858) GATT_GAP: client wrote: 1[0m
+Guru Meditation Error: Core  1 panic'ed (LoadProhibited). Exception was unhandled.
+
+Core  1 register dump:
+PC      : 0x400014dc  PS      : 0x00060430  A0      : 0x80124385  A1      : 0x3ffdf100  
+A2      : 0x00000001  A3      : 0xfffffffd  A4      : 0x000000ff  A5      : 0x0000ff00  
+A6      : 0x00ff0000  A7      : 0xff000000  A8      : 0x00000000  A9      : 0x3ffdf0c0  
+A10     : 0x00000000  A11     : 0x00000001  A12     : 0x3ffdf344  A13     : 0x00000000  
+A14     : 0x3f403664  A15     : 0x3ffdf314  SAR     : 0x00000004  EXCCAUSE: 0x0000001c  
+EXCVADDR: 0x00000001  LBEG    : 0x400014fd  LEND    : 0x4000150d  LCOUNT  : 0xfffffffd  
+
+
+Backtrace: 0x400014d9:0x3ffdf100 0x40124382:0x3ffdf110 0x4011c1c5:0x3ffdf430 0x40098647:0x3ffdf460 0x400d9163:0x3ffdf4c0 0x4009219d:0x3ffdf500
+
+
+
+
+ELF file SHA256: 6f9f577e5
+
+Rebooting...
+ets Jul 29 2019 12:21:46
+
+rst:0xc (SW_CPU_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6180
+load:0x40078000,len:15852
+load:0x40080400,len:3876
+entry 0x4008063c
+[0;32mI (27) boot: ESP-IDF v5.5.6-dirty 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Dec  8 2026 15:08:42[0m
+[0;32mI (27) boot: chip revision: v3.1[0m
+[0;32mI (29) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (33) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (36) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (40) boot: Partition Table:[0m
+[0;32mI (42) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (49) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (55) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (62) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (69) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=18274h ( 98932) map[0m
+[0;32mI (110) esp_image: segment 1: paddr=0002829c vaddr=3ffbdb60 size=05268h ( 21096) load[0m
+[0;32mI (118) esp_image: segment 2: paddr=0002d50c vaddr=40080000 size=02b0ch ( 11020) load[0m
+[0;32mI (122) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=5c8c4h (379076) map[0m
+[0;32mI (253) esp_image: segment 4: paddr=0008c8ec vaddr=40082b0c size=18ab8h (101048) load[0m
+[0;32mI (293) esp_image: segment 5: paddr=000a53ac vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (307) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (312) cpu_start: Multicore app[0m
+[0;32mI (321) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (321) cpu_start: Pro cpu start user code[0m
+[0;32mI (321) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (323) app_init: Application information:[0m
+[0;32mI (327) app_init: Project name:     GATT_MP3[0m
+[0;32mI (331) app_init: App version:      6bf92bc-dirty[0m
+[0;32mI (335) app_init: Compile time:     Dec  8 2026 14:43:41[0m
+[0;32mI (340) app_init: ELF file SHA256:  6f9f577e5...[0m
+[0;32mI (345) app_init: ESP-IDF:          v5.5.6-dirty[0m
+[0;32mI (349) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (353) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (357) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (361) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (367) heap_init: At 3FFAFF10 len 000000F0 (0 KiB): DRAM[0m
+[0;32mI (372) heap_init: At 3FFB6388 len 00001C78 (7 KiB): DRAM[0m
+[0;32mI (377) heap_init: At 3FFB9A20 len 00004108 (16 KiB): DRAM[0m
+[0;32mI (382) heap_init: At 3FFC45D8 len 0001BA28 (110 KiB): DRAM[0m
+[0;32mI (388) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (393) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (399) heap_init: At 4009B5C4 len 00004A3C (18 KiB): IRAM[0m
+[0;32mI (405) spi_flash: detected chip: generic[0m
+[0;32mI (407) spi_flash: flash io: dio[0m
+[0;33mW (410) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (424) coexist: coex firmware version: 99f7a27[0m
+[0;32mI (428) main_task: Started on CPU0[0m
+[0;32mI (428) main_task: Calling app_main()[0m
+[0;32mI (438) SPI: Initinalizing SD Card[0m
+[0;32mI (438) SPI: Mounting file system[0m
+[0;32mI (438) sdspi_transaction: cmd=52, R1 response: command not supported[0m
+[0;32mI (478) sdspi_transaction: cmd=5, R1 response: command not supported[0m
+Name: 
+Type: SDHC
+Speed: 8.00 MHz (limit: 8.00 MHz)
+Size: 7680MB
+CSD: ver=2, sector_size=512, capacity=15728640 read_bl_len=9
+SSR: bus_width=1
+[0;32mI (508) SPI: Mounting file system[0m
+[0;32mI (508) I2S: I2S Init DONE[0m
+[0;32mI (518) BTDM_INIT: BT controller compile version [919c7f4][0m
+[0;32mI (518) BTDM_INIT: Using main XTAL as clock source[0m
+[0;32mI (518) BTDM_INIT: Bluetooth MAC: 08:a6:f7:ba:6c:92[0m
+[0;32mI (528) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (848) main_task: Returned from app_main()[0m
+[0;32mI (888) NimBLE: GAP procedure initiated: advertise; [0m
+[0;32mI (888) NimBLE: disc_mode=2[0m
+[0;32mI (888) NimBLE:  adv_channel_map=0 own_addr_type=0 adv_filter_policy=0 adv_itvl_min=0 adv_itvl_max=0[0m
+[0;32mI (898) NimBLE: [0m
+
+[0;32mI (898) GATT_GAP: advertising as NThanh[0m

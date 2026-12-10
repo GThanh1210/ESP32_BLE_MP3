@@ -1,0 +1,41 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.6\tools/idf_monitor.py -p COM19 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\84899\Desktop\ESP32\Project_ESP32\GATT_MP3\build\GATT_MP3.elf C:\Users\84899\Desktop\ESP32\Project_ESP32\GATT_MP3\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.6\tools\idf.py' '-p' 'COM19'
+--- WARNING: GDB cannot open serial ports accessed as COMx
+--- NOTE: Using \\.\COM19 instead...
+--- esp-idf-monitor 1.10.0 on \\.\COM19 115200
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+--- 0x40080400: _invalid_pc_placeholder at C:/Espressif/frameworks/esp-idf-v5.5.6/components/xtensa/xtensa_vectors.S:2259
+--- 0x4008063c: call_start_cpu0 at C:/Espressif/frameworks/esp-idf-v5.5.6/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x400014dc: strlen in ROM
+--- 0x400014fd: strlen in ROM
+--- 0x4000150d: strlen in ROM
+--- 0x400014d9: strlen in ROM
+--- 0x40124382: _vfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1521
+--- 0x4011c1c5: vprintf at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vprintf.c:34
+--- 0x40098647: esp_log_va at C:/Espressif/frameworks/esp-idf-v5.5.6/components/log/src/log.c:43(inlined by) esp_log at C:/Espressif/frameworks/esp-idf-v5.5.6/components/log/src/log.c:88
+--- 0x400d9163: audio_player_task at C:/Users/84899/Desktop/ESP32/Project_ESP32/GATT_MP3/main/GATT_MP3.c:253
+--- 0x4009219d: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.5.6/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40080400: _invalid_pc_placeholder at C:/Espressif/frameworks/esp-idf-v5.5.6/components/xtensa/xtensa_vectors.S:2259
+--- 0x4008063c: call_start_cpu0 at C:/Espressif/frameworks/esp-idf-v5.5.6/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x400014dc: strlen in ROM
+--- 0x400014fd: strlen in ROM
+--- 0x4000150d: strlen in ROM
+--- 0x400014d9: strlen in ROM
+--- 0x40124382: _vfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1521
+--- 0x4011c1c5: vprintf at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vprintf.c:34
+--- 0x40098647: esp_log_va at C:/Espressif/frameworks/esp-idf-v5.5.6/components/log/src/log.c:43(inlined by) esp_log at C:/Espressif/frameworks/esp-idf-v5.5.6/components/log/src/log.c:88
+--- 0x400d9163: audio_player_task at C:/Users/84899/Desktop/ESP32/Project_ESP32/GATT_MP3/main/GATT_MP3.c:253
+--- 0x4009219d: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.5.6/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40080400: _invalid_pc_placeholder at C:/Espressif/frameworks/esp-idf-v5.5.6/components/xtensa/xtensa_vectors.S:2259
+--- 0x4008063c: call_start_cpu0 at C:/Espressif/frameworks/esp-idf-v5.5.6/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x400014dc: strlen in ROM
+--- 0x400014fd: strlen in ROM
+--- 0x4000150d: strlen in ROM
+--- 0x400014d9: strlen in ROM
+--- 0x40124382: _vfprintf_r at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vfprintf.c:1521
+--- 0x4011c1c5: vprintf at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/newlib/newlib/libc/stdio/vprintf.c:34
+--- 0x40098647: esp_log_va at C:/Espressif/frameworks/esp-idf-v5.5.6/components/log/src/log.c:43(inlined by) esp_log at C:/Espressif/frameworks/esp-idf-v5.5.6/components/log/src/log.c:88
+--- 0x400d9163: audio_player_task at C:/Users/84899/Desktop/ESP32/Project_ESP32/GATT_MP3/main/GATT_MP3.c:253
+--- 0x4009219d: vPortTaskWrapper at C:/Espressif/frameworks/esp-idf-v5.5.6/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x40080400: _invalid_pc_placeholder at C:/Espressif/frameworks/esp-idf-v5.5.6/components/xtensa/xtensa_vectors.S:2259
+--- 0x4008063c: call_start_cpu0 at C:/Espressif/frameworks/esp-idf-v5.5.6/components/bootloader/subproject/main/bootloader_start.c:27
+
